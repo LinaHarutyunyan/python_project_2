@@ -8,7 +8,7 @@ A terminal version of the classic dice game Craps. Enter your name, then play as
 Requires Python 3.6 or newer.
 
 ```
-python3 project_2.py
+python3 craps_game.py
 ```
 
 ## How the game works
